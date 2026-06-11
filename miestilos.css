@@ -1,0 +1,495 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root{
+
+--fondo:#f8f4fa;
+--papel:#ffffff;
+
+--rosa:#d88cb3;
+--morado:#7c5ba6;
+--morado-oscuro:#5b3f85;
+--azul:#7db8da;
+--azul-claro:#b9dff5;
+
+--texto:#444;
+--borde:#e2d7ea;
+
+--fuente-titulo:'Cormorant Garamond', serif;
+--fuente-texto:'Poppins', sans-serif;
+
+}
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:
+linear-gradient(rgba(245,241,232,.95), rgba(245,241,232,.95)),
+url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+font-family:var(--fuente-texto);
+color:var(--texto);
+line-height:1.7;
+text-align: justify;
+}
+
+/* ==========================
+CONTENEDOR
+========================== */
+
+.contenedor{
+width:min(1200px,95%);
+margin:40px auto;
+background:var(--papel);
+border-radius:25px;
+padding:40px;
+box-shadow:
+0 15px 40px rgba(0,0,0,.08);
+}
+
+/* ==========================
+HEADER
+========================== */
+
+.header{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    margin-bottom:50px;
+    padding-bottom:25px;
+    border-bottom:2px solid var(--borde);
+}
+
+.logo-titulo{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    align-self:flex-start;
+}
+
+.logo{
+    width:90px;
+}
+
+.logo-titulo span{
+    font-family:var(--fuente-titulo);
+    font-size:2.2rem;
+    font-weight:700;
+    color:var(--morado-oscuro);
+}
+
+.logo{
+width:90px;
+}
+
+.menu{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:var(--morado-oscuro);
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+.menu a:hover{
+    background:var(--morado);
+    color:white;
+}
+
+/* ==========================
+HERO
+========================== */
+
+.hero,
+.hero-paec,
+.hero-matematicas{
+    background:linear-gradient(
+        135deg,
+        var(--papel),
+        var(--papel),
+        var(--papel)
+    );
+
+    color:black;
+    border-radius:25px;
+    padding:70px 40px;
+    text-align:center;
+margin-bottom:40px;
+```
+
+}
+
+.hero h1,
+.hero-paec h1,
+.hero-matematicas h1{
+font-family:var(--fuente-titulo);
+font-size:4rem;
+margin-bottom:15px;
+color:black;
+}
+
+.hero p,
+.hero-paec p,
+.hero-matematicas p{
+max-width:900px;
+margin:auto;
+font-size:1.1rem;
+}
+
+/* ==========================
+INTRO
+========================== */
+
+.use-cases{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+margin-bottom:50px;
+}
+
+.use-texto h2{
+font-family:var(--fuente-titulo);
+font-size:3rem;
+color:var(--azul);
+margin-bottom:15px;
+}
+
+.use-texto span{
+color:var(--dorado);
+font-weight:bold;
+text-transform:uppercase;
+}
+
+.hero-img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+/* ==========================
+TARJETAS HEXAGONALES
+========================== */
+
+.tarjetas{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+    margin-top:30px;
+}
+
+.card{
+    width:300px;
+    min-height:280px;
+
+    background:linear-gradient(
+        135deg,
+        var(--morado),
+        var(--rosa)
+    );
+
+    color:white;
+
+    clip-path:circle(
+        25% 0%,
+        75% 0%,
+        100% 50%,
+        75% 100%,
+        25% 100%,
+        0% 50%
+    );
+
+    padding:40px 30px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+
+    background:linear-gradient(
+        135deg,
+        var(--azul),
+        var(--morado)
+    );
+
+    background:linear-gradient(
+        135deg,
+        #c89b5b,
+        #9f7440
+    );
+}
+
+.card h3{
+    font-family:var(--fuente-titulo);
+    color:white;
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.card p,
+.card li{
+    color:#f4f4f4;
+    font-size:.95rem;
+}
+
+.card ul{
+    padding-left:18px;
+    text-align:left;
+}
+/* ==========================
+PAEC
+========================== */
+
+.paec-seccion{
+background:var(--azul-claro);
+border-left:8px solid var(--azul);
+border-radius:18px;
+padding:30px;
+margin-bottom:25px;
+box-shadow:
+0 10px 25px rgba(0,0,0,.06);
+transition:.3s;
+}
+
+.paec-seccion:hover{
+transform:translateY(-6px);
+}
+
+.paec-seccion h3{
+font-family:var(--fuente-titulo);
+color:var(--morado-oscuro);
+font-size:2rem;
+margin-bottom:10px;
+}
+
+.paec-seccion ul{
+padding-left:20px;
+}
+
+/* ==========================
+TEMAS
+========================== */
+
+.tema-card{ background:var(--papel); border-left:8px solid var
+ (--dorado); border-radius:18px; padding:30px; margin-bottom:35px;
+ box-shadow: 0 10px 25px rgba(0,0,0,.08); transition:.3s; }
+
+.tema-card:hover{
+transform:translateY(-8px);
+}
+
+.tema-header{
+display:flex;
+align-items:center;
+gap:20px;
+margin-bottom:20px;
+}
+
+.tema-numero{
+width:75px;
+height:75px;
+border-radius:50%;
+background:var(--morado);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+font-size:1.4rem;
+}
+
+.tema-header h3{
+font-family:var(--fuente-titulo);
+color:var(--azul);
+font-size:2.3rem;
+}
+
+.tema-imagen{
+width:100%;
+max-width:550px;
+display:block;
+margin:25px auto;
+border-radius:18px;
+transition:.4s;
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.tema-imagen:hover{
+transform:scale(1.03);
+}
+
+/* ==========================
+BOTONES
+========================== */
+
+.botones-tema{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.btn-video,
+.btn-ejercicios{
+text-decoration:none;
+padding:14px 24px;
+border-radius:12px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-video{
+background:var(--azul);
+color:black;
+}
+
+.btn-video:hover{
+background:var(--azul-claro);
+}
+
+.btn-ejercicios{
+background:var(--morado);
+color:black;
+}
+
+.btn-ejercicios:hover{
+opacity:.9;
+}
+
+/* ==========================
+FORMULARIOS
+========================== */
+
+.form-grupo{
+margin-bottom:20px;
+}
+
+.form-grupo label{
+display:block;
+margin-bottom:8px;
+font-weight:600;
+color:var(--azul);
+}
+
+.form-control{
+width:100%;
+padding:14px;
+border:2px solid var(--borde);
+border-radius:12px;
+font-family:var(--fuente-texto);
+}
+
+.form-control:focus{
+outline:none;
+border-color:var(--azul);
+}
+
+.btn-enviar{
+background:var(--azul);
+color:white;
+border:none;
+padding:15px 25px;
+border-radius:12px;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-enviar:hover{
+background:var(--azul-claro);
+}
+
+/* ==========================
+FOOTER
+========================== */
+
+footer{
+    background:linear-gradient(
+        135deg,
+        var(--morado-oscuro),
+        var(--morado)
+    );
+
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+/* ==========================
+RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+```
+.use-cases{
+    grid-template-columns:1fr;
+}
+
+.hero h1,
+.hero-paec h1,
+.hero-matematicas h1{
+    font-size:2.8rem;
+}
+
+.tema-header{
+    flex-direction:column;
+    text-align:center;
+}
+
+.menu{
+    flex-direction:column;
+    align-items:center;
+}
+
+.contenedor{
+    padding:25px;
+}
+```
+
+}
+
+@media(max-width:600px){
+
+```
+.logo-titulo{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1,
+.hero-paec h1,
+.hero-matematicas h1{
+    font-size:2.2rem;
+}
+
+.use-texto h2{
+    font-size:2.2rem;
+}
+
+.tema-header h3{
+    font-size:1.8rem;
+}
+```
+
+}
